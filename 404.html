@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Az oldal nem található – Budapest ostroma</title>
+<script>
+// A régi (Adobe Portfolio) címek átirányítása a főoldal megfelelő részére
+(function(){
+  var p=location.pathname.replace(/\/+$/,'').toLowerCase();
+  var map={'/alkotok-1':'#alkotok','/alkotok':'#alkotok','/inspiraciok':'#inspiraciok','/szakirodalom':'#szakirodalom','/interjuk':'#interjuk','/work':''};
+  if(p in map){location.replace('/'+map[p]);}
+})();
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="notfound"><main><h1>Ez az oldal nem létezik.</h1><p><a href="/">Vissza a Budapest ostroma főoldalára</a></p></main></body>
+</html>
