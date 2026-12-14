@@ -180,6 +180,9 @@ a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
 .foot nav{display:flex;gap:24px;flex-wrap:wrap}
 .foot nav a{text-decoration:none}.foot nav a:hover{text-decoration:underline}
 
+.support{flex-basis:100%;margin:0 0 28px;padding-bottom:28px;border-bottom:1px solid rgba(30,28,25,.25);font-family:var(--text);font-size:clamp(17px,1.2vw + 8px,20px);line-height:1.45;max-width:none}
+.support{text-wrap:balance}
+
 /* 404 */
 .notfound{background:var(--plaster);color:var(--soot);min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px}
 .notfound h1{font-family:var(--display);font-weight:800;font-stretch:75%;font-size:clamp(40px,7vw,80px);margin:0 0 12px}
